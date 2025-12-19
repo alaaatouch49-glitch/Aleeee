@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Amine 🎉</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+.card {
+  background: rgba(255,255,255,0.15);
+  padding: 35px;
+  border-radius: 25px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+img {
+  width: 220px;
+  border-radius: 20px;
+  margin: 20px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.heart {
+  font-size: 28px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Happy Birthday Amine 🎂</h1>
+
+  <!-- الصورة -->
+  <img src="IMAGE_URL_HERE" alt="Us">
+
+  <p>
+    Today is not just your birthday,  
+    it’s the day the most amazing person was born 💫  
+  </p>
+
+  <p>
+    I’m so proud of you, of your strength,  
+    your heart, and everything you are ❤️  
+  </p>
+
+  <p>
+    May all your dreams come true,  
+    and may I always be by your side 💕  
+  </p>
+
+  <p class="heart">I love you endlessly 💖</p>
+</div>
+
+</body>
+</html>
